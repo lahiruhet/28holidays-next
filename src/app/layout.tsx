@@ -4,6 +4,7 @@ import Script from "next/script";
 import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import FloatingWhatsApp from "@/components/FloatingWhatsApp";
 
 const siteName = "28Holidays";
 const siteUrl = "https://www.28holidays.com";
@@ -120,12 +121,12 @@ export const metadata: Metadata = {
   manifest: "/favicon_io/site.webmanifest",
   icons: {
     icon: [
-      { url: "/favicon_io/android-chrome-192x192.png", sizes: "192x192", type: "image/png" },
-      { url: "/favicon_io/favicon-32x32.png", sizes: "32x32", type: "image/png" },
-      { url: "/favicon.ico", sizes: "any" },
+      { url: "/favicon_io/android-chrome-192x192.png?v=2", sizes: "192x192", type: "image/png" },
+      { url: "/favicon_io/favicon-32x32.png?v=2", sizes: "32x32", type: "image/png" },
+      { url: "/favicon.ico?v=2", sizes: "any" },
     ],
-    shortcut: ["/favicon.ico"],
-    apple: [{ url: "/favicon_io/apple-touch-icon.png", sizes: "180x180", type: "image/png" }],
+    shortcut: ["/favicon.ico?v=2"],
+    apple: [{ url: "/favicon_io/apple-touch-icon.png?v=2", sizes: "180x180", type: "image/png" }],
   },
 };
 
@@ -140,6 +141,7 @@ export default function RootLayout({
         <Header />
         {children}
         <Footer />
+        <FloatingWhatsApp />
         <Script
           src={`https://www.googletagmanager.com/gtag/js?id=${googleTagId}`}
           strategy="lazyOnload"

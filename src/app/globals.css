@@ -66,6 +66,48 @@ h1, h2, h3, h4, h5, h6 {
   background-color: #1da851;
 }
 
+.floating-whatsapp {
+  align-items: center;
+  background-color: #25D366;
+  border-radius: 9999px;
+  bottom: 6.75rem;
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.18);
+  color: #ffffff;
+  display: flex;
+  height: 3rem;
+  justify-content: center;
+  position: fixed;
+  right: 1rem;
+  transition: background-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+  width: 3rem;
+  z-index: 40;
+}
+
+.floating-whatsapp:hover {
+  background-color: #1da851;
+  box-shadow: 0 14px 30px rgba(15, 23, 42, 0.22);
+  transform: translateY(-2px);
+}
+
+.floating-whatsapp:focus-visible {
+  outline: 3px solid rgba(37, 211, 102, 0.35);
+  outline-offset: 4px;
+}
+
+.floating-whatsapp svg {
+  height: 1.45rem;
+  width: 1.45rem;
+}
+
+@media (min-width: 768px) {
+  .floating-whatsapp {
+    bottom: 7.5rem;
+    height: 3.125rem;
+    right: 1.5rem;
+    width: 3.125rem;
+  }
+}
+
 .section-label {
   color: var(--primary);
   font-size: 0.75rem;
